@@ -4,7 +4,7 @@ A collection of research experiments exploring how deep-learning models can reco
 
 These are separate experiments rather than one end-to-end application. The alignment utility may be useful when preparing 3D data, but each model has its own input format, preprocessing steps, configuration and output structure.
 
-> **Scope:** The models are trained to reconstruct artificial masked regions from surrounding image context. They are not complete-MRI synthesis systems, lesion detectors, segmentation models or clinically validated diagnostic tools. Reconstruction metrics describe performance on the artificial masks used by each experiment; they do not establish clinical performance.
+> **Scope:** The models are trained to reconstruct artificial masked regions from surrounding image context.
 
 ## Repository contents
 
